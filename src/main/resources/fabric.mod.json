@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "surebox_auction_tracker",
+  "version": "${version}",
+  "name": "SureBox Auction Tracker",
+  "description": "Client-side auction price history and listing highlights.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pro.surebox.tracker.SureBoxTrackerClient"
+    ]
+  },
+  "mixins": [
+    "surebox_auction_tracker.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
