@@ -16,7 +16,7 @@ public abstract class HandledScreenMixin {
     @Shadow protected int topPos;
 
     @Inject(method = "renderSlot", at = @At("HEAD"))
-    private void surebox$highlightAuctionListing(GuiGraphics graphics, Slot slot, CallbackInfo ci) {
+    private void surebox$highlightAuctionListing(GuiGraphics graphics, Slot slot, int mouseX, int mouseY, CallbackInfo ci) {
         if (!PriceTracker.isAuctionScreen()) return;
         int color = PriceTracker.highlightColor(slot.getItem());
         if (color == 0) return;
